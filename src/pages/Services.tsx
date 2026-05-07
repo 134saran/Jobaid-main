@@ -6,67 +6,48 @@ import { Users, FileText, Search, CreditCard, Settings, ArrowRight, CheckCircle 
 const services = [
   {
     icon: Users,
-    title: 'Permanent Staffing',
-    slug: 'permanent-staffing',
-    description: 'Build your dream team with full-time employees who perfectly match your culture and goals.',
+    title: 'IT',
+    slug: 'it',
+    description: 'End-to-end recruitment solutions for IT roles across technologies.',
     features: [
-      'Comprehensive candidate screening',
-      'Cultural fit assessment',
-      'Background verification',
-      'Onboarding support',
-      'Replacement guarantee',
+      'Development',
+      'Testing',
+      'Cloud',
+      'Data Science',
+      'AI/ML Engineer',
     ],
   },
   {
     icon: FileText,
-    title: 'Contract Staffing',
-    slug: 'contract-staffing',
-    description: 'Flexible workforce solutions for project-based needs with quick deployment and scaling.',
+    title: 'Non-IT',
+    slug: 'non-it',
+    description: 'Hiring solutions for operational and support roles.',
     features: [
-      'Rapid deployment',
-      'Flexible contracts',
-      'Compliance management',
-      'Payroll handling',
-      'Performance monitoring',
-    ],
-  },
-  {
-    icon: Search,
-    title: 'Executive Search',
-    slug: 'executive-search',
-    description: 'Specialized recruitment for C-suite and senior leadership positions.',
-    features: [
-      'Confidential searches',
-      'Leadership assessment',
-      'Market mapping',
-      'Succession planning',
-      'Executive coaching',
+      'Non Voice',
+      'Voice',
+      'Process Associate',
+      'Medical Coding',
     ],
   },
   {
     icon: CreditCard,
-    title: 'Payroll Services',
-    slug: 'payroll-services',
-    description: 'End-to-end payroll management ensuring accuracy, compliance, and employee satisfaction.',
+    title: 'Finance',
+    slug: 'finance',
+    description: 'Specialized recruitment for financial and investment roles.',
     features: [
-      'Salary processing',
-      'Tax compliance',
-      'Benefits administration',
-      'Leave management',
-      'Statutory filings',
+      'Financial Analyst',
+      'Equity Dealer',
+      'Portfolio Manager',
+      'Stock Market Analyst',
     ],
   },
   {
     icon: Settings,
-    title: 'HR Consulting',
-    slug: 'hr-consulting',
-    description: 'Strategic HR guidance to optimize your workforce, policies, and organizational culture.',
+    title: 'Medical',
+    slug: 'medical',
+    description: 'Healthcare staffing and recruitment services.',
     features: [
-      'HR policy development',
-      'Compensation benchmarking',
-      'Performance management',
-      'Employee engagement',
-      'Training programs',
+      'Nursing',
     ],
   },
 ];
@@ -82,11 +63,10 @@ export default function ServicesPage() {
               Our Services
             </span>
             <h1 className="heading-1 text-foreground mb-6">
-              Comprehensive <span className="text-gradient">HR Solutions</span>
+              Comprehensive <span className="text-gradient">Recruitment Solutions</span>
             </h1>
             <p className="text-lg text-muted-foreground leading-relaxed">
-              From talent acquisition to HR consulting, we offer a complete suite of 
-              services designed to help your organization thrive.
+We provide recruitment services across IT, Non-IT, Finance, and Medical sectors to help organizations build strong teams.
             </p>
           </div>
         </div>

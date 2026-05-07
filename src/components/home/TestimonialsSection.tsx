@@ -5,28 +5,25 @@ import testimonial3 from '@/assets/testimonial-3.png';
 
 const testimonials = [
   {
-    name: 'Sarah Johnson',
+    name: 'Dinesh Kumar',
     role: 'HR Director',
-    company: 'TechCorp Inc.',
+    company: 'MPEZ-SEZ.',
     content: 'Jobaid transformed our hiring process. Their understanding of our company culture and technical requirements was exceptional.',
-    rating: 5,
-    image: testimonial1,
+    rating: 4,
   },
   {
-    name: 'Michael Chen',
+    name: 'Archana Rahul',
     role: 'CEO',
-    company: 'HealthPlus',
+    company: 'Inspirisys.',
     content: 'The executive search team found us the perfect CFO within weeks. Their professionalism and network are unmatched.',
     rating: 5,
-    image: testimonial2,
   },
   {
-    name: 'Emily Rodriguez',
-    role: 'Operations Manager',
-    company: 'RetailMax',
-    content: 'Contract staffing through Jobaid saved us during peak season. Reliable, quick, and quality candidates every time.',
-    rating: 5,
-    image: testimonial3,
+    name: 'Aravindh Vijay',
+    role: 'CEO',
+    company: 'Promethen Software Solutions.',
+    content: 'Reliable, quick,and quality candidates every time.Their responsiveness and professionalism made the entire hiring process smooth and efficient.',   
+    rating: 4,
   },
 ];
 
@@ -68,11 +65,7 @@ export default function TestimonialsSection() {
               </p>
 
               <div className="flex items-center gap-4">
-                <img 
-                  src={testimonial.image} 
-                  alt={testimonial.name}
-                  className="w-12 h-12 rounded-full object-cover"
-                />
+
                 <div>
                   <p className="font-semibold text-foreground">{testimonial.name}</p>
                   <p className="text-sm text-muted-foreground">

@@ -12,11 +12,11 @@ const navigation = [
     name: 'Our Services',
     href: '/services',
     dropdown: [
-      { name: 'Permanent Staffing', href: '/services/permanent-staffing' },
-      { name: 'Contract Staffing', href: '/services/contract-staffing' },
-      { name: 'Executive Search', href: '/services/executive-search' },
-      { name: 'Payroll Services', href: '/services/payroll-services' },
-      { name: 'HR Consulting', href: '/services/hr-consulting' },
+      { name: 'IT', href: '/services/it' },
+      { name: 'NON-IT', href: '/services/non-it' },
+      { name: 'Finance', href: '/services/finance' },
+      { name: 'Medical', href: '/services/medical' },
+      // { name: 'HR Consulting', href: '/services/hr-consulting' },
     ],
   },
   { name: 'Job Seekers', href: '/job-seekers' },
@@ -120,7 +120,7 @@ export default function Header() {
           {/* CTA Buttons */}
           <div className="hidden lg:flex items-center gap-3">
             <Button variant="outline" size="sm" asChild>
-              <Link to="/job-seekers">Apply for Jobs</Link>
+              <Link to="/hire-talent">Apply for Jobs</Link>
             </Button>
           </div>
 

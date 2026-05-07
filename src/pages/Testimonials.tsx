@@ -12,48 +12,42 @@ const testimonials = [
     role: 'HR Director',
     company: 'TechCorp Inc.',
     content: 'Jobaid completely transformed our hiring process. Their understanding of our company culture and technical requirements was exceptional. Within just 3 weeks, they filled 5 critical positions.',
-    rating: 5,
-    image: testimonial1,
+    rating: 4,
   },
   {
-    name: 'Michael Chen',
+    name: 'Adithya ',
     role: 'CEO',
-    company: 'HealthPlus',
+    company: 'UPS',
     content: 'The executive search team found us the perfect CFO within weeks. Their professionalism, network, and commitment to understanding our needs is unmatched in the industry.',
-    rating: 5,
-    image: testimonial2,
+    rating: 4,
   },
   {
-    name: 'Emily Rodriguez',
+    name: 'Lekhapriyadharshini',
     role: 'Operations Manager',
-    company: 'RetailMax',
+    company: 'Intell',
     content: 'Contract staffing through Jobaid saved us during peak season. Reliable, quick, and quality candidates every time. They truly understand the retail industry dynamics.',
-    rating: 5,
-    image: testimonial3,
+    rating: 4,
   },
   {
-    name: 'David Thompson',
+    name: 'David ',
     role: 'Founder',
-    company: 'StartupX',
+    company: 'TCS',
     content: 'As a startup, finding the right early hires was crucial. Jobaid not only found us great talent but also provided valuable HR consulting that helped us build strong foundations.',
-    rating: 5,
-    image: testimonial1,
+    rating: 4,
   },
   {
-    name: 'Lisa Wang',
+    name: 'Arun kumar',
     role: 'VP of Engineering',
     company: 'CodeBase',
     content: 'The technical recruitment team at Jobaid truly understands the tech landscape. They consistently deliver candidates who are not just skilled but also great cultural fits.',
     rating: 5,
-    image: testimonial3,
   },
   {
-    name: 'Robert Martinez',
+    name: 'Aradhya',
     role: 'CFO',
     company: 'FinanceHub',
     content: 'Jobaid\'s payroll services have been a game-changer for us. Accurate, compliant, and hassle-free. Their attention to detail and proactive communication is commendable.',
-    rating: 5,
-    image: testimonial2,
+    rating: 4,
   },
 ];
 
@@ -101,11 +95,7 @@ export default function TestimonialsPage() {
                 </p>
 
                 <div className="flex items-center gap-4">
-                  <img 
-                    src={testimonial.image} 
-                    alt={testimonial.name}
-                    className="w-12 h-12 rounded-full object-cover"
-                  />
+
                   <div>
                     <p className="font-semibold text-foreground">{testimonial.name}</p>
                     <p className="text-sm text-muted-foreground">

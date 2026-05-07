@@ -1,12 +1,12 @@
 const clients = [
-  'TechCorp',
-  'HealthPlus',
-  'FinanceHub',
-  'RetailMax',
-  'BuildRight',
-  'EduGlobal',
-  'AeroWings',
-  'MediaPro',
+  'Tidel Park',
+  'Hesperus automation',
+  'DLF',
+  'Pondichery park',
+  'CIEF',
+  'Jipmer',
+  'TIDEL pARK',
+  'DLF',
 ];
 
 export default function ClientsSection() {

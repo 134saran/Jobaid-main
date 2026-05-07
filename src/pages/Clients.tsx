@@ -4,27 +4,28 @@ import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 
 const clients = [
-  { name: 'TechCorp', industry: 'Technology' },
-  { name: 'HealthPlus', industry: 'Healthcare' },
-  { name: 'FinanceHub', industry: 'Finance' },
-  { name: 'RetailMax', industry: 'Retail' },
-  { name: 'BuildRight', industry: 'Construction' },
-  { name: 'EduGlobal', industry: 'Education' },
-  { name: 'AeroWings', industry: 'Aviation' },
-  { name: 'MediaPro', industry: 'Media' },
-  { name: 'FoodChain', industry: 'F&B' },
-  { name: 'LogiMove', industry: 'Logistics' },
-  { name: 'GreenEnergy', industry: 'Energy' },
-  { name: 'AutoDrive', industry: 'Automotive' },
+  { name: 'CIEL HR', logo: '/clientlogos/logo1.png' },
+  { name: 'TIDEL PARK', logo: '/clientlogos/logo6.jpg' },
+  { name: 'DLF', logo: '/clientlogos/logo5.jpg' }, 
+  { name: 'JIPMER', logo: '/clientlogos/logo4.jpg' },
+  { name: 'PONDICHERRY PORT', logo: '/clientlogos/logo3.jpg' },
+  { name: 'HESPERUS AUTOMATION', logo: '/clientlogos/logo2.png' }, 
+  { name: 'TIDEL PARK', logo: '/clientlogos/logo6.jpg' } ,
+  { name: 'PONDICHERY PORT', logo: '/clientlogos/logo3.jpg' },
+  { name: 'DLF', logo: '/clientlogos/logo5.jpg' }, 
+
+  { name: 'JIPMER' , logo: '/clientlogos/logo4.jpg' },
+  { name: 'CIEL HR', logo: '/clientlogos/logo1.png' },
+  { name: 'HESPERUS AUTOMATION', logo: '/clientlogos/logo2.png' },
 ];
 
 const industries = [
-  { name: 'Technology', count: 120 },
-  { name: 'Healthcare', count: 85 },
-  { name: 'Finance', count: 75 },
-  { name: 'Manufacturing', count: 60 },
-  { name: 'Retail', count: 55 },
-  { name: 'Education', count: 40 },
+  { name: 'Hesperus automation', count: 80 },
+  { name: 'Dlf', count: 55 },
+  { name: 'CIEF', count: 25 },
+  { name: 'Pondichery park', count: 30 },
+  { name: 'Tidel park', count: 65 },
+  { name: 'Jipmer', count: 20 },
 ];
 
 export default function ClientsPage() {
@@ -57,11 +58,14 @@ export default function ClientsPage() {
                 key={index}
                 className="bg-card rounded-2xl p-8 text-center shadow-soft card-hover border border-border"
               >
-                <div className="w-16 h-16 rounded-2xl bg-accent mx-auto mb-4 flex items-center justify-center">
-                  <span className="text-2xl font-bold text-primary">{client.name.charAt(0)}</span>
-                </div>
+<div className="w-20 h-20 mx-auto mb-4 flex items-center justify-center">
+  <img
+    src={client.logo}
+    alt={client.name}
+    className="max-h-16 object-contain"
+  />
+</div>
                 <h3 className="font-semibold text-foreground mb-1">{client.name}</h3>
-                <p className="text-sm text-muted-foreground">{client.industry}</p>
               </div>
             ))}
           </div>

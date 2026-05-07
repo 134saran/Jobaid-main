@@ -76,7 +76,7 @@ export default function WhyChooseUsSection() {
               <p className="text-sm text-muted-foreground">Client Satisfaction</p>
             </div>
             <div className="bg-card rounded-2xl p-6 shadow-soft text-center mt-8">
-              <p className="text-4xl font-bold text-primary mb-2">72h</p>
+              <p className="text-4xl font-bold text-primary mb-2">24h</p>
               <p className="text-sm text-muted-foreground">Avg. Response Time</p>
             </div>
             <div className="bg-card rounded-2xl p-6 shadow-soft text-center">

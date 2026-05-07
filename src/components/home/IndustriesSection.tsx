@@ -10,14 +10,14 @@ import {
 } from 'lucide-react';
 
 const industries = [
-  { icon: Cpu, name: 'Technology', positions: '2,500+' },
+  { icon: Cpu, name: ' Information Technology', positions: '2,500+' },
   { icon: Stethoscope, name: 'Healthcare', positions: '1,800+' },
   { icon: Banknote, name: 'Finance', positions: '1,200+' },
   { icon: Factory, name: 'Manufacturing', positions: '950+' },
-  { icon: ShoppingBag, name: 'Retail', positions: '780+' },
-  { icon: Building2, name: 'Real Estate', positions: '620+' },
-  { icon: Plane, name: 'Aviation', positions: '450+' },
-  { icon: GraduationCap, name: 'Education', positions: '380+' },
+  { icon: ShoppingBag, name: 'Testing', positions: '780+' },
+  { icon: Building2, name: 'Non-it', positions: '620+' },
+  { icon: Plane, name: 'AI/ML Engineer', positions: '450+' },
+  { icon: GraduationCap, name: 'Data Science', positions: '380+' },
 ];
 
 export default function IndustriesSection() {

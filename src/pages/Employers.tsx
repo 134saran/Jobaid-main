@@ -28,12 +28,10 @@ const benefits = [
 ];
 
 const services = [
-  'Permanent Staffing',
-  'Contract Staffing',
-  'Executive Search',
-  'Payroll Services',
-  'HR Consulting',
-  'Bulk Hiring',
+  'Information Technology',
+  'NON - IT',
+  'Finance',
+  'Medical',
 ];
 
 export default function Employers() {
@@ -121,7 +119,7 @@ export default function Employers() {
         <div className="container-custom">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
             <div className="text-center">
-              <p className="text-4xl font-bold text-primary mb-2">10,000+</p>
+              <p className="text-4xl font-bold text-primary mb-2">1,500+</p>
               <p className="text-muted-foreground">Successful Placements</p>
             </div>
             <div className="text-center">

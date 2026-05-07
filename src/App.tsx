@@ -18,6 +18,9 @@ import Achievements from "./pages/Achievements";
 import Testimonials from "./pages/Testimonials";
 import NotFound from "./pages/NotFound";
 import EmployerForm from "./pages/EmployerForm";
+import ApplyFresherPage from "./pages/ApplyFresherPage";
+import ApplyExperiencedPage from "./pages/ApplyExperiencedPage";
+import HireTalentPage from "./pages/HireTalentPage";
 
 
 const queryClient = new QueryClient();
@@ -44,6 +47,9 @@ const App = () => (
     <Route path="/blogs" element={<Achievements />} />
     <Route path="/blogs/achievements" element={<Achievements />} />
     <Route path="/blogs/testimonials" element={<Testimonials />} />
+    <Route path="/apply-fresher" element={<ApplyFresherPage />} />
+<Route path="/apply-experienced" element={<ApplyExperiencedPage />} />
+<Route path="/hire-talent" element={<HireTalentPage />} />
 
     <Route path="*" element={<NotFound />} />
   </Routes>

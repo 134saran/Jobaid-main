@@ -28,11 +28,11 @@ const values = [
 ];
 
 const milestones = [
-  { year: '2009', title: 'Founded', description: 'Jobaid was established with a vision to transform recruitment.' },
-  { year: '2012', title: 'Expansion', description: 'Opened offices across major cities nationwide.' },
-  { year: '2016', title: '5000 Placements', description: 'Reached our first major milestone in placements.' },
-  { year: '2020', title: 'Digital Transformation', description: 'Launched our advanced AI-powered recruitment platform.' },
-  { year: '2024', title: 'Global Reach', description: 'Expanded services to international markets.' },
+  { year: '2020', title: 'Founded', description: 'Jobaid was established with a vision to transform recruitment.' },
+  { year: '2022', title: 'Expansion', description: 'Opened offices across major cities nationwide.' },
+  { year: '2023', title: '500+ Placements', description: 'Reached our first major milestone in placements.' },
+  { year: '2024', title: 'Digital Transformation', description: 'Launched our advanced AI-powered recruitment platform.' },
+  { year: '2025', title: 'Global Reach', description: 'Expanded services to international markets.' },
 ];
 
 export default function AboutPage() {
